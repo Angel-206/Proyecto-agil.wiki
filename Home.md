@@ -1,0 +1,1 @@
+aqui se detallaran las partes del proyecto
